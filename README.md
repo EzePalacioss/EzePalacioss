@@ -12,5 +12,8 @@ I'm a software web developer with a strong passion for creating visually appeali
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 
+#### 🖥️ Frameworks
+![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
+
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EzePalacioss&layout=compact)
 
