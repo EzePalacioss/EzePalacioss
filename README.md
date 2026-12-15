@@ -4,8 +4,4 @@ I'm a software web developer with a strong passion for creating visually appeali
 </p>
 
 ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=EzePalacioss&layout=compact)
-<br>
-<a href="https://komarev.com/ghpvc/?username=EzePalacioss&style=for-the-badge">
-    <img src="https://komarev.com/ghpvc/?username=EzePalacioss&style=for-the-badge">
-</a>
 
